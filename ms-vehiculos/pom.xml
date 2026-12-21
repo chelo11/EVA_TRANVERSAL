@@ -29,7 +29,7 @@
         <!-- Ejecuta Lombok explicitamente: desde el JDK 23 javac ya no corre los
              procesadores de anotaciones por defecto (JDK 21 tambien acepta la opcion) -->
         <maven.compiler.proc>full</maven.compiler.proc>
-        <springdoc-openapi.version>2.10.0</springdoc-openapi.version>
+        <springdoc-openapi.version>2.10.2</springdoc-openapi.version>
         <jacoco.version>0.8.16</jacoco.version>
 
         <!-- Parches de seguridad sobre el BOM de Spring Boot 3.5.16 (ultima 3.5.x publicada):
